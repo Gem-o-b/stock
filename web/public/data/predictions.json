@@ -17922,14 +17922,14 @@
     "date": "2026-12-01",
     "target_date": "2026-12-02",
     "prediction": "SHORT",
-    "confidence": 0.7558,
-    "probability_long": 0.2442,
-    "probability_short": 0.7558,
-    "kospi_close": 5161.51,
+    "confidence": 0.6192,
+    "probability_long": 0.3808,
+    "probability_short": 0.6192,
+    "kospi_close": 5221.17,
     "sentiment": {
-      "avg_score": 0.2722,
-      "positive_ratio": 0.4667,
-      "negative_ratio": 0.0667,
+      "avg_score": 0.525,
+      "positive_ratio": 0.6333,
+      "negative_ratio": 0.0333,
       "article_count": 30
     },
     "reasons": {
@@ -17937,84 +17937,84 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1326.390015,
+          "value": 1325.160034,
           "importance": 281,
-          "contribution": 372715.5941,
+          "contribution": 372369.9696,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -286.549914,
+          "value": -285.598074,
           "importance": 187,
-          "contribution": 53584.834,
+          "contribution": 53406.8398,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -254.533365,
+          "value": -249.774163,
           "importance": 178,
-          "contribution": 45306.939,
+          "contribution": 44459.801,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 48.245384,
+          "value": 49.604673,
           "importance": 227,
-          "contribution": 10951.7022,
+          "contribution": 11260.2609,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 22.9,
+          "value": 21.959999,
           "importance": 235,
-          "contribution": 5381.4999,
+          "contribution": 5160.5998,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 48.25,
+        "rsi_14": 49.6,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 22.9,
+        "vix_level": 21.96,
         "vix_status": "불안",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-02 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 47%, 부정 7%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 22.9로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.4%, 나스닥 +0.8%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
+      "summary": "AI 모델은 2026-12-02 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 63%, 부정 3%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 22.0로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.6%, 나스닥 +1.4%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
       "news_headlines": [
         {
-          "title": "“美 수출 통제 강화에 반도체 펀더멘털 흔들려”",
-          "press": "조선일보"
+          "title": "뉴욕증시, AI·반도체·보안주 반등에 나스닥 1.5%↑…앤트로픽 16% 급등",
+          "press": "디지털데일리"
         },
         {
-          "title": "[주식 매매 상위 종목 및 환율] 2026년 11월 30일자",
-          "press": "조선일보"
+          "title": "다시 고개 드는 바닥론, AI주 강세 지속…앤트로픽 15.86% ↑",
+          "press": "한국경제TV"
         },
         {
-          "title": "[주요경제지표] 2026년 11월 30일자",
-          "press": "조선일보"
+          "title": "반도체 테마 중 수익률 1위… K반도체 먼저 주목한 ETF",
+          "press": "머니투데이"
         },
         {
-          "title": "[단신]한투신탁운용, 美 AI 6개 기업 투자하는 ETF 상장 外",
-          "press": "동아일보"
+          "title": "국제유가, 2020년 3월 이후 최대 월간 낙폭 [글로벌 머니플로우]",
+          "press": "한국경제TV"
         },
         {
-          "title": "[애널리스트의 마켓뷰]레버리지 줄이고 성장할 종목 분할 매수해야",
-          "press": "동아일보"
+          "title": "앤트로픽, 차세대 양자 암호 'ML-KEM' 뚫었나…양자내성 보안주 일제히 급등-[美증시 특징주]",
+          "press": "한국경제TV"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-01 01:40"
+    "updated_at": "2026-12-01 06:44"
   }
 ]
