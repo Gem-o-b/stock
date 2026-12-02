@@ -1,12 +1,12 @@
 {
-  "total_predictions": 183,
-  "evaluated_predictions": 171,
+  "total_predictions": 184,
+  "evaluated_predictions": 172,
   "correct_predictions": 87,
-  "accuracy_all": 0.5088,
-  "accuracy_7d": 0.25,
-  "accuracy_30d": 0.5238,
-  "cumulative_return": -0.114061,
-  "total_trades": 171,
+  "accuracy_all": 0.5058,
+  "accuracy_7d": 0.0,
+  "accuracy_30d": 0.4762,
+  "cumulative_return": -0.135727,
+  "total_trades": 172,
   "daily_returns": [
     {
       "date": "2026-03-23",
@@ -691,7 +691,11 @@
     {
       "date": "2026-11-30",
       "return": -0.023844
+    },
+    {
+      "date": "2026-12-01",
+      "return": -0.024456
     }
   ],
-  "last_updated": "2026-12-02 15:15"
+  "last_updated": "2026-12-03 07:28"
 }
