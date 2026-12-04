@@ -18210,9 +18210,9 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "SHORT",
+    "actual_close": 5241.55,
+    "is_correct": true,
     "updated_at": "2026-12-03 19:47"
   },
   {
@@ -18313,5 +18313,104 @@
     "actual_close": null,
     "is_correct": null,
     "updated_at": "2026-12-04 14:46"
+  },
+  {
+    "date": "2026-12-07",
+    "target_date": "2026-12-08",
+    "prediction": "SHORT",
+    "confidence": 0.8028,
+    "probability_long": 0.1972,
+    "probability_short": 0.8028,
+    "kospi_close": 5241.55,
+    "sentiment": {
+      "avg_score": -0.0908,
+      "positive_ratio": 0.2,
+      "negative_ratio": 0.3333,
+      "article_count": 30
+    },
+    "reasons": {
+      "top_factors": [
+        {
+          "name": "환율 수준",
+          "feature": "usdkrw_level",
+          "value": 1317.589966,
+          "importance": 266,
+          "contribution": 350478.9309,
+          "impact": "SHORT",
+          "description": "고환율 → 수출 유리/외인 매도"
+        },
+        {
+          "name": "MACD 시그널",
+          "feature": "macd_signal",
+          "value": -202.339657,
+          "importance": 143,
+          "contribution": 28934.5709,
+          "impact": "SHORT",
+          "description": "MACD 시그널 음수 → 매도 신호"
+        },
+        {
+          "name": "MACD",
+          "feature": "macd",
+          "value": -109.826615,
+          "importance": 191,
+          "contribution": 20976.8834,
+          "impact": "SHORT",
+          "description": "MACD 음수 → 하락 추세"
+        },
+        {
+          "name": "RSI(14)",
+          "feature": "rsi_14",
+          "value": 52.897172,
+          "importance": 211,
+          "contribution": 11161.3034,
+          "impact": "LONG",
+          "description": "RSI 높음 → 과매수 구간"
+        },
+        {
+          "name": "VIX 수준",
+          "feature": "vix_level",
+          "value": 20.0,
+          "importance": 270,
+          "contribution": 5400.0,
+          "impact": "SHORT",
+          "description": "높은 공포지수 → 시장 불안"
+        }
+      ],
+      "market_summary": {
+        "rsi_14": 52.9,
+        "rsi_signal": "중립",
+        "macd_signal": "매수",
+        "vix_level": 20.0,
+        "vix_status": "불안",
+        "trend": "5일 이동평균 하회"
+      },
+      "summary": "AI 모델은 2026-12-08 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 20%, 부정 33%입니다.\n\n[시장 상황] 공포지수(VIX)가 20.0로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -1.2%, 나스닥 -2.1%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "news_headlines": [
+        {
+          "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+          "press": "한국경제"
+        },
+        {
+          "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 4일자",
+          "press": "조선일보"
+        },
+        {
+          "title": "삼전닉스 주가 떠받치다 내 대출금리 상승?…증안펀드의 독한 청구서 [홍길용의 화식열전](928회)",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "정보유출 추가 확인 삼성증권…고객보호 강화 방안 마련",
+          "press": "데일리안"
+        },
+        {
+          "title": "'주가조작 충격파' 성호전자…증권가 전망 뜯어보니[종목e슈]",
+          "press": "이데일리"
+        }
+      ]
+    },
+    "actual": null,
+    "actual_close": null,
+    "is_correct": null,
+    "updated_at": "2026-12-05 02:31"
   }
 ]
