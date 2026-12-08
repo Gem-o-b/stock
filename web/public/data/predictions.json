@@ -18408,23 +18408,23 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "LONG",
+    "actual_close": 5328.41,
+    "is_correct": true,
     "updated_at": "2026-12-07 18:32"
   },
   {
     "date": "2026-12-08",
     "target_date": "2026-12-09",
-    "prediction": "LONG",
-    "confidence": 0.5355,
-    "probability_long": 0.5355,
-    "probability_short": 0.4645,
-    "kospi_close": 5223.94,
+    "prediction": "SHORT",
+    "confidence": 0.6453,
+    "probability_long": 0.3547,
+    "probability_short": 0.6453,
+    "kospi_close": 5328.41,
     "sentiment": {
-      "avg_score": -0.0567,
-      "positive_ratio": 0.3667,
-      "negative_ratio": 0.4,
+      "avg_score": -0.0356,
+      "positive_ratio": 0.2667,
+      "negative_ratio": 0.2333,
       "article_count": 30
     },
     "reasons": {
@@ -18432,36 +18432,36 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1312.609985,
+          "value": 1320.349976,
           "importance": 266,
-          "contribution": 349154.2561,
+          "contribution": 351213.0935,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -181.470915,
+          "value": -161.032002,
           "importance": 143,
-          "contribution": 25950.3408,
+          "contribution": 23027.5763,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -97.995946,
+          "value": -79.276351,
           "importance": 191,
-          "contribution": 18717.2257,
+          "contribution": 15141.7831,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 55.505936,
+          "value": 55.611365,
           "importance": 211,
-          "contribution": 11711.7524,
+          "contribution": 11733.998,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
@@ -18476,40 +18476,40 @@
         }
       ],
       "market_summary": {
-        "rsi_14": 55.51,
+        "rsi_14": 55.61,
         "rsi_signal": "중립",
         "macd_signal": "매수",
         "vix_level": 23.26,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-09 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 40%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.3로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -1.0%, 나스닥 -1.5%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-09 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 27%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.3로 다소 불안한 수준입니다.",
       "news_headlines": [
         {
-          "title": "스페이스X·테슬라 합병 무산…나스닥 1.49%↓ [뉴욕증시 브리핑]",
+          "title": "코스피 5,300선 반등 마감…수급 공방은 계속",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "'만오천피'도 가능하다더니…내년 코스피 전망치 대폭 하향한 JP모건",
+          "press": "아시아경제"
+        },
+        {
+          "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
           "press": "한국경제"
         },
         {
-          "title": "로봇 시대, 투자도 달라진다?…휴머노이드 ETF ‘질주’",
-          "press": "데일리안"
+          "title": "AI 거품만 걱정했는데…국제결제은행의 또 다른 경고",
+          "press": "한국경제TV"
         },
         {
-          "title": "2100만개면 충분할까…흔들리는 ‘디지털 금’",
-          "press": "데일리안"
-        },
-        {
-          "title": "코스피 변곡점 될 '슈퍼위크'…FOMC·CPI·브로드컴에 쏠린 눈",
-          "press": "아시아경제"
-        },
-        {
-          "title": "\"LS에코에너지, 역대 최대 매출에 이익도 50% 늘어…목표가 유지\"[클릭 e종목]",
-          "press": "아시아경제"
+          "title": "1만2500 간다더니...JP모건, 내년 코스피 전망 7200으로 하향",
+          "press": "이데일리"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-08 07:14"
+    "updated_at": "2026-12-08 20:42"
   }
 ]
