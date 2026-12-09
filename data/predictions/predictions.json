@@ -18507,23 +18507,23 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "SHORT",
+    "actual_close": 5260.88,
+    "is_correct": true,
     "updated_at": "2026-12-08 20:42"
   },
   {
     "date": "2026-12-09",
     "target_date": "2026-12-10",
     "prediction": "LONG",
-    "confidence": 0.7328,
-    "probability_long": 0.7328,
-    "probability_short": 0.2672,
-    "kospi_close": 5328.41,
+    "confidence": 0.8301,
+    "probability_long": 0.8301,
+    "probability_short": 0.1699,
+    "kospi_close": 5260.88,
     "sentiment": {
-      "avg_score": -0.1333,
+      "avg_score": -0.0324,
       "positive_ratio": 0.2333,
-      "negative_ratio": 0.3667,
+      "negative_ratio": 0.2333,
       "article_count": 30
     },
     "reasons": {
@@ -18531,84 +18531,84 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1318.560059,
+          "value": 1320.910034,
           "importance": 266,
-          "contribution": 350736.9756,
+          "contribution": 351362.0691,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -161.032002,
+          "value": -142.644317,
           "importance": 143,
-          "contribution": 23027.5763,
+          "contribution": 20398.1373,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -79.276351,
+          "value": -69.093577,
           "importance": 191,
-          "contribution": 15141.7831,
+          "contribution": 13196.8731,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 55.611365,
+          "value": 52.64785,
           "importance": 211,
-          "contribution": 11733.998,
+          "contribution": 11108.6964,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 21.559999,
+          "value": 21.83,
           "importance": 270,
-          "contribution": 5821.1999,
+          "contribution": 5894.1,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 55.61,
+        "rsi_14": 52.65,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 21.56,
+        "vix_level": 21.83,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-10 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 부정적입니다. 수집된 30건의 기사 중 부정 37%, 긍정 23%로 시장에 악재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 21.6로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.4%, 나스닥 +0.8%) 국내 시장에 긍정적인 영향을 줄 수 있습니다.",
+      "summary": "AI 모델은 2026-12-10 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 23%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 21.8로 다소 불안한 수준입니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
         {
-          "title": "기업 달러예금 700억달러·엔화예금 1조엔 넘어…역대 최대",
-          "press": "연합뉴스"
+          "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
+          "press": "전자신문"
         },
         {
-          "title": "낮에도 열린 미국 증시…거래 늘었지만 유동성은 과제",
-          "press": "연합뉴스TV"
+          "title": "[데일리안 오늘뉴스 종합] \"한동훈 옆에 세워달라\"던 한준호, 의혹 확산에 대권꿈 흑역사 되나, 中, 삼성·SK 경쟁사 창신메모리 공장 송전선 '나랏돈'으로 깐다, 李 지지율 35.3%…호남·40대 민심 흔들 등",
+          "press": "데일리안"
         },
         {
-          "title": "비트코인 추락에…앤트로픽, 자사 AI모델 암호해독 활용금지",
-          "press": "연합뉴스"
+          "title": "조원태, 한진칼 최대주주 복귀 임박… 지분 0.49% 매입 권리 확보",
+          "press": "서울경제"
         },
         {
-          "title": "로젠버그 \"美 경기 급속히 악화…내년 10년물 금리 4%로 하락\"",
-          "press": "아시아경제"
+          "title": "미국에서 삼성 투자 알리는 ‘이 사람’, “지금이 한국의 황금기”…누군가 보니",
+          "press": "헤럴드경제"
         },
         {
-          "title": "삼성카드, 창사 38년 만에 첫 노조 출범…오늘 설립총회",
-          "press": "연합뉴스"
+          "title": "원안위, 한울 6호기 재가동 허용… 정기검사 완료",
+          "press": "서울경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-09 05:59"
+    "updated_at": "2026-12-09 21:25"
   }
 ]
