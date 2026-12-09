@@ -18615,9 +18615,9 @@
     "date": "2026-12-10",
     "target_date": "2026-12-11",
     "prediction": "LONG",
-    "confidence": 0.8069,
-    "probability_long": 0.8069,
-    "probability_short": 0.1931,
+    "confidence": 0.7724,
+    "probability_long": 0.7724,
+    "probability_short": 0.2276,
     "kospi_close": 5260.88,
     "sentiment": {
       "avg_score": 0.1446,
@@ -18630,9 +18630,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1320.189941,
+          "value": 1320.099976,
           "importance": 266,
-          "contribution": 351170.5244,
+          "contribution": 351146.5935,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -18666,9 +18666,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 21.559999,
+          "value": 21.52,
           "importance": 270,
-          "contribution": 5821.1999,
+          "contribution": 5810.4001,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -18677,12 +18677,16 @@
         "rsi_14": 52.65,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 21.56,
+        "vix_level": 21.52,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-11 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 13%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 21.6로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -0.2%, 나스닥 -0.1%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-11 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 13%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 21.5로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -0.2%, 나스닥 -0.1%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
+        {
+          "title": "\"외인 팔만큼 다 판 상황\" 괴로워도 버텨라?...내년 상반기 7500 보는 이유[부꾸미]",
+          "press": "머니투데이"
+        },
         {
           "title": "G20 앞두고 美 의회 대중 압박 강화…\"내년 미·중 갈등 심화 전망\"",
           "press": "아시아경제"
@@ -18698,16 +18702,12 @@
         {
           "title": "[주요경제지표] 2026년 12월 9일자",
           "press": "조선일보"
-        },
-        {
-          "title": "퇴직연금 수익률 담합의혹… 공정위, 6개 증권사 조사",
-          "press": "동아일보"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-10 03:19"
+    "updated_at": "2026-12-10 03:44"
   }
 ]
