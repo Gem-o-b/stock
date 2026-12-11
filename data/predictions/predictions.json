@@ -18813,14 +18813,14 @@
     "date": "2026-12-14",
     "target_date": "2026-12-15",
     "prediction": "LONG",
-    "confidence": 0.7788,
-    "probability_long": 0.7788,
-    "probability_short": 0.2212,
+    "confidence": 0.7545,
+    "probability_long": 0.7545,
+    "probability_short": 0.2455,
     "kospi_close": 5064.32,
     "sentiment": {
-      "avg_score": -0.0852,
-      "positive_ratio": 0.2333,
-      "negative_ratio": 0.3667,
+      "avg_score": 0.1048,
+      "positive_ratio": 0.3667,
+      "negative_ratio": 0.2333,
       "article_count": 30
     },
     "reasons": {
@@ -18828,9 +18828,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1326.420044,
+          "value": 1324.949951,
           "importance": 266,
-          "contribution": 352827.7317,
+          "contribution": 352436.687,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -18864,9 +18864,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 23.92,
+          "value": 23.559999,
           "importance": 270,
-          "contribution": 6458.4,
+          "contribution": 6361.1999,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -18875,37 +18875,37 @@
         "rsi_14": 57.84,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 23.92,
+        "vix_level": 23.56,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-15 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 23%, 부정 37%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.9로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.6%, 나스닥 +0.9%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-15 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 23%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 23.6로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.3%, 나스닥 +1.1%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
         {
-          "title": "‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워",
-          "press": "조선일보"
+          "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+          "press": "매일경제"
         },
         {
-          "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
-          "press": "한국경제"
+          "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
+          "press": "연합뉴스"
         },
         {
-          "title": "투자 기회 어디에…누빈자산운용이 꼽은 '5대 테마'는",
-          "press": "데일리안"
+          "title": "[속보]美증시, AI 급락 하루만에 숨 고르기…나스닥 1.1%↑",
+          "press": "이데일리"
         },
         {
-          "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
-          "press": "한국경제"
+          "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
+          "press": "매일경제"
         },
         {
-          "title": "‘유진+다올’의 교훈…의무공개매수, M&A 독려보다 주주가치 봐야 [홍길용의 화식열전](929회)",
-          "press": "헤럴드경제"
+          "title": "“5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유",
+          "press": "매일경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-12 01:08"
+    "updated_at": "2026-12-12 06:18"
   }
 ]
