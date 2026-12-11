@@ -18714,14 +18714,14 @@
     "date": "2026-12-11",
     "target_date": "2026-12-14",
     "prediction": "SHORT",
-    "confidence": 0.9977,
-    "probability_long": 0.0023,
-    "probability_short": 0.9977,
+    "confidence": 0.9941,
+    "probability_long": 0.0059,
+    "probability_short": 0.9941,
     "kospi_close": 5351.09,
     "sentiment": {
-      "avg_score": -0.0022,
-      "positive_ratio": 0.3,
-      "negative_ratio": 0.3333,
+      "avg_score": 0.2222,
+      "positive_ratio": 0.3333,
+      "negative_ratio": 0.1333,
       "article_count": 30
     },
     "reasons": {
@@ -18729,9 +18729,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1326.780029,
+          "value": 1317.099976,
           "importance": 266,
-          "contribution": 352923.4878,
+          "contribution": 350348.5935,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -18765,9 +18765,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 25.950001,
+          "value": 26.23,
           "importance": 270,
-          "contribution": 7006.5002,
+          "contribution": 7082.0999,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -18776,37 +18776,37 @@
         "rsi_14": 61.22,
         "rsi_signal": "강세",
         "macd_signal": "매수",
-        "vix_level": 25.95,
+        "vix_level": 26.23,
         "vix_status": "불안",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-14 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 33%입니다.\n\n[시장 상황] 공포지수(VIX)가 26.0로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -2.6%, 나스닥 -2.6%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
+      "summary": "AI 모델은 2026-12-14 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 33%, 부정 13%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 26.2로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -2.9%, 나스닥 -3.0%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
       "news_headlines": [
         {
-          "title": "[시대데스크/황국상]37년 전에도 안 통했던 약발",
-          "press": "시대신문"
+          "title": "정부·현대차, 부품사 미래차 전환 지원 '속도'…8.5조 투입·인력 5.1만명 양성",
+          "press": "이데일리"
         },
         {
-          "title": "코스피, 5,350선 상승 마감…코스닥은 730선",
-          "press": "연합뉴스TV"
+          "title": "한미반도체, 200억 규모 자사주 취득 신탁계약",
+          "press": "뉴시스"
         },
         {
-          "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락",
-          "press": "연합뉴스"
+          "title": "우리투자증권, 지주 지원업고 자기자본 3조 코앞…11호 종투사 '속도'",
+          "press": "블로터"
         },
         {
-          "title": "ELB 담합 조사에… 증권사 자금조달 비상",
-          "press": "머니투데이"
+          "title": "KKR “한국, 지배구조 개선에 투자 매력 높아져”…반도체 쏠림은 경계 [시그널]",
+          "press": "서울경제"
         },
         {
-          "title": "美 근원 CPI 상승률 6개월 만에 최고…추가 긴축 가능성 여전(종합)",
-          "press": "아시아경제"
+          "title": "디아이티, 479억 규모 반도체 제조 장비 공급계약",
+          "press": "헤럴드경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-11 05:39"
+    "updated_at": "2026-12-11 11:07"
   }
 ]
