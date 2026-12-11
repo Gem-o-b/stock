@@ -18813,13 +18813,13 @@
     "date": "2026-12-14",
     "target_date": "2026-12-15",
     "prediction": "LONG",
-    "confidence": 0.7545,
-    "probability_long": 0.7545,
-    "probability_short": 0.2455,
+    "confidence": 0.6892,
+    "probability_long": 0.6892,
+    "probability_short": 0.3108,
     "kospi_close": 5064.32,
     "sentiment": {
-      "avg_score": 0.1048,
-      "positive_ratio": 0.3667,
+      "avg_score": 0.0801,
+      "positive_ratio": 0.3333,
       "negative_ratio": 0.2333,
       "article_count": 30
     },
@@ -18828,9 +18828,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1324.949951,
+          "value": 1324.900024,
           "importance": 266,
-          "contribution": 352436.687,
+          "contribution": 352423.4065,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -18864,9 +18864,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 23.559999,
+          "value": 23.25,
           "importance": 270,
-          "contribution": 6361.1999,
+          "contribution": 6277.5,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -18875,12 +18875,24 @@
         "rsi_14": 57.84,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 23.56,
+        "vix_level": 23.25,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-15 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 23%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 23.6로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.3%, 나스닥 +1.1%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-15 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 33%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.2로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.3%, 나스닥 +1.1%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
+        {
+          "title": "AI 차익실현 로베코운용, 한국증시 '기회'로 꼽은 분야는",
+          "press": "데일리안"
+        },
+        {
+          "title": "유가 하락 힘 받은 뉴욕 증시, 하락세 멈추고 반등",
+          "press": "뉴시스"
+        },
+        {
+          "title": "\"부동산 쏠림\" 이유 있네…투자수익 서울부동산 연 12%·코스피 7%",
+          "press": "머니투데이"
+        },
         {
           "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
           "press": "매일경제"
@@ -18888,24 +18900,12 @@
         {
           "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
           "press": "연합뉴스"
-        },
-        {
-          "title": "[속보]美증시, AI 급락 하루만에 숨 고르기…나스닥 1.1%↑",
-          "press": "이데일리"
-        },
-        {
-          "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
-          "press": "매일경제"
-        },
-        {
-          "title": "“5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유",
-          "press": "매일경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-12 06:18"
+    "updated_at": "2026-12-12 06:45"
   }
 ]
