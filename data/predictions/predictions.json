@@ -18912,13 +18912,13 @@
     "date": "2026-12-15",
     "target_date": "2026-12-16",
     "prediction": "SHORT",
-    "confidence": 0.8507,
-    "probability_long": 0.1493,
-    "probability_short": 0.8507,
+    "confidence": 0.8699,
+    "probability_long": 0.1301,
+    "probability_short": 0.8699,
     "kospi_close": 5131.24,
     "sentiment": {
-      "avg_score": -0.1425,
-      "positive_ratio": 0.2333,
+      "avg_score": -0.0556,
+      "positive_ratio": 0.3,
       "negative_ratio": 0.4,
       "article_count": 30
     },
@@ -18927,9 +18927,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1324.449951,
+          "value": 1324.410034,
           "importance": 266,
-          "contribution": 352303.687,
+          "contribution": 352293.0691,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -18963,9 +18963,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 24.58,
+          "value": 24.610001,
           "importance": 270,
-          "contribution": 6636.6,
+          "contribution": 6644.7002,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -18974,37 +18974,37 @@
         "rsi_14": 53.07,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 24.58,
+        "vix_level": 24.61,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-16 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 부정적입니다. 수집된 30건의 기사 중 부정 40%, 긍정 23%로 시장에 악재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 24.6로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -1.2%, 나스닥 -1.2%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-16 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 40%입니다.\n\n[시장 상황] 공포지수(VIX)가 24.6로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -1.2%, 나스닥 -1.2%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
         {
-          "title": "MS 사장 \"AI 대재앙 발생 전 행동해야\"…美의회에 입법 촉구",
+          "title": "삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나",
+          "press": "데일리안"
+        },
+        {
+          "title": "美 경제에 '굿뉴스'인데…코스피에는 '배드뉴스'?",
+          "press": "뉴시스"
+        },
+        {
+          "title": "업황 무게 더 무거워진 한샘…소비·주택경기 모두 침체[클릭e종목]",
           "press": "아시아경제"
         },
         {
-          "title": "뉴욕증시, 기술주·은행주 약세에 반등 실패…3대지수 1%대↓",
-          "press": "연합뉴스"
+          "title": "불확실성 교차하는 금리와 AI…산타랠리 조건은[클릭 e시장]",
+          "press": "아시아경제"
         },
         {
-          "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
-          "press": "한국경제"
-        },
-        {
-          "title": "\"하루 8000억 매수세 사라진다\"…폭락 버틴 개미들 긴장감 높아지는 까닭",
-          "press": "한국경제TV"
+          "title": "살 땐 '비싸게', 팔 땐 '싸게'…증권사 옥죄는 교육세, 개미 지갑 노린다",
+          "press": "머니투데이"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-15 06:29"
+    "updated_at": "2026-12-15 07:04"
   }
 ]
