@@ -19110,14 +19110,14 @@
     "date": "2026-12-17",
     "target_date": "2026-12-18",
     "prediction": "LONG",
-    "confidence": 0.5525,
-    "probability_long": 0.5525,
-    "probability_short": 0.4475,
+    "confidence": 0.7329,
+    "probability_long": 0.7329,
+    "probability_short": 0.2671,
     "kospi_close": 5039.69,
     "sentiment": {
-      "avg_score": 0.0678,
-      "positive_ratio": 0.3333,
-      "negative_ratio": 0.2333,
+      "avg_score": 0.0828,
+      "positive_ratio": 0.4333,
+      "negative_ratio": 0.2667,
       "article_count": 30
     },
     "reasons": {
@@ -19125,9 +19125,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1355.689941,
+          "value": 1355.420044,
           "importance": 266,
-          "contribution": 360613.5244,
+          "contribution": 360541.7317,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19161,9 +19161,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 24.940001,
+          "value": 23.58,
           "importance": 270,
-          "contribution": 6733.8001,
+          "contribution": 6366.6,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -19172,37 +19172,37 @@
         "rsi_14": 58.79,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 24.94,
+        "vix_level": 23.58,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-18 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 33%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 24.9로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +0.3%, 나스닥 +0.5%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-18 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 43%, 부정 27%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.6로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +1.4%, 나스닥 +1.7%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
         {
-          "title": "韓·美·日 은행주, 동반 약세 보이는 까닭은?",
-          "press": "조선일보"
+          "title": "저가매수가 지킨 5000선… '마이크론 실적'에 쏠린 눈",
+          "press": "머니투데이"
         },
         {
-          "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 16일자",
-          "press": "조선일보"
+          "title": "\"한미 증시, 내년 상반기 반등 전망…미 경기 확장·실질금리 플러스 우호적\"",
+          "press": "뉴시스"
         },
         {
-          "title": "애플, 마이크론과 85억달러 계약…美 메모리 반도체 생산 확대",
-          "press": "아시아경제"
+          "title": "고점서 '반토막' 삼전 17만원대인데…\"지금이 기회\"라는 고수의 조언",
+          "press": "한국경제TV"
         },
         {
-          "title": "[주요경제지표] 2026년 12월 16일자",
-          "press": "조선일보"
+          "title": "\"1월 수익률 경쟁 시작되면 韓 증시 다시 선두권 갈 것\"…내년 상반기 반등론 솔솔",
+          "press": "뉴시스"
         },
         {
-          "title": "[뉴욕증시]반도체 반등에도 긴축 우려에 혼조",
-          "press": "아시아경제"
+          "title": "법안대로면 '0주'…유수홀딩스 개미는 왜 오너값 받나",
+          "press": "한국경제TV"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-17 00:51"
+    "updated_at": "2026-12-17 04:12"
   }
 ]
