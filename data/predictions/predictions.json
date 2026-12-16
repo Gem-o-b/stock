@@ -19011,14 +19011,14 @@
     "date": "2026-12-16",
     "target_date": "2026-12-17",
     "prediction": "LONG",
-    "confidence": 0.5662,
-    "probability_long": 0.5662,
-    "probability_short": 0.4338,
+    "confidence": 0.6618,
+    "probability_long": 0.6618,
+    "probability_short": 0.3382,
     "kospi_close": 5010.04,
     "sentiment": {
-      "avg_score": 0.1356,
-      "positive_ratio": 0.4,
-      "negative_ratio": 0.2333,
+      "avg_score": 0.1178,
+      "positive_ratio": 0.4667,
+      "negative_ratio": 0.2667,
       "article_count": 30
     },
     "reasons": {
@@ -19026,9 +19026,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1340.030029,
+          "value": 1323.23999,
           "importance": 266,
-          "contribution": 356447.9878,
+          "contribution": 351981.8374,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19062,9 +19062,9 @@
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 24.450001,
+          "value": 25.4,
           "importance": 270,
-          "contribution": 6601.5002,
+          "contribution": 6857.9999,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
@@ -19073,37 +19073,37 @@
         "rsi_14": 58.44,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 24.45,
+        "vix_level": 25.4,
         "vix_status": "불안",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-17 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 40%, 부정 23%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 24.5로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -0.5%, 나스닥 +0.1%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-17 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 47%, 부정 27%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 25.4로 다소 불안한 수준입니다. 미국 증시가 전일 하락하여 (S&P500 -1.3%, 나스닥 -0.9%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
       "news_headlines": [
         {
-          "title": "트럼프, 시진핑과 AI 규제 협력 논의 예고…정상 간 밀착에도 미·중 '전략적 교착'",
-          "press": "아시아경제"
+          "title": "공개매수가 턱밑까지 오른 유수홀딩스… ‘막차 탑승’ 주의보 [줍줍리포트]",
+          "press": "서울경제"
         },
         {
-          "title": "[단독] \"예타 우회 꼼수 안 된다\"던 박홍근… 본인도 법안 12건 공동발의",
-          "press": "한국일보"
+          "title": "현대차證 \"SK텔레콤, 본업 대비 과도한 주가 조정…목표가 상향\"",
+          "press": "뉴스1"
         },
         {
-          "title": "[단독] '부동산판 금감원' 온다…특사경 50여 명, 28개 법률 위반 수사",
-          "press": "한국일보"
+          "title": "LIG디펜스앤에어로스페이스, 2559억 규모 장거리레이더 양산 계약",
+          "press": "뉴시스"
         },
         {
-          "title": "뉴욕 연은 총재 \"내년 추가 긴축 적절\"…AI發 물가 압력 지속",
-          "press": "아시아경제"
+          "title": "빗썸, 잠자는 자산 2345억원 주인 찾아준다…최고 보유액 28억원",
+          "press": "뉴시스"
         },
         {
-          "title": "표결중 접속 끊길라… 첫 안건도 '통신장애 대비'로 바꿨다",
-          "press": "머니투데이"
+          "title": "신한증권 \"퇴직연금 원리금보장 수익률 증권업 최상위 사업자\"",
+          "press": "연합뉴스"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-16 05:03"
+    "updated_at": "2026-12-16 09:40"
   }
 ]
