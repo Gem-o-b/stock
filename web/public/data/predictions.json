@@ -19101,23 +19101,23 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "LONG",
+    "actual_close": 5124.62,
+    "is_correct": false,
     "updated_at": "2026-12-16 21:07"
   },
   {
     "date": "2026-12-17",
     "target_date": "2026-12-18",
-    "prediction": "LONG",
-    "confidence": 0.7329,
-    "probability_long": 0.7329,
-    "probability_short": 0.2671,
-    "kospi_close": 5039.69,
+    "prediction": "SHORT",
+    "confidence": 0.7738,
+    "probability_long": 0.2262,
+    "probability_short": 0.7738,
+    "kospi_close": 5124.62,
     "sentiment": {
-      "avg_score": 0.0828,
-      "positive_ratio": 0.4333,
-      "negative_ratio": 0.2667,
+      "avg_score": 0.7067,
+      "positive_ratio": 0.7333,
+      "negative_ratio": 0.0,
       "article_count": 30
     },
     "reasons": {
@@ -19125,84 +19125,84 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1355.420044,
+          "value": 1345.380005,
           "importance": 266,
-          "contribution": 360541.7317,
+          "contribution": 357871.0813,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -79.438866,
+          "value": -75.489722,
           "importance": 191,
-          "contribution": 15172.8233,
+          "contribution": 14418.537,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -93.626046,
+          "value": -89.998781,
           "importance": 143,
-          "contribution": 13388.5246,
+          "contribution": 12869.8257,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 58.791632,
+          "value": 55.974494,
           "importance": 211,
-          "contribution": 12405.0344,
+          "contribution": 11810.6182,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 23.58,
+          "value": 23.77,
           "importance": 270,
-          "contribution": 6366.6,
+          "contribution": 6417.9001,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 58.79,
+        "rsi_14": 55.97,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 23.58,
+        "vix_level": 23.77,
         "vix_status": "불안",
-        "trend": "5일 이동평균 하회"
+        "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-18 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 43%, 부정 27%입니다.\n\n[시장 상황] 공포지수(VIX)가 23.6로 다소 불안한 수준입니다. 미국 증시가 전일 상승하여 (S&P500 +1.4%, 나스닥 +1.7%) 국내 시장에 긍정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-18 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 73%, 부정 0%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 23.8로 다소 불안한 수준입니다.",
       "news_headlines": [
         {
-          "title": "저가매수가 지킨 5000선… '마이크론 실적'에 쏠린 눈",
+          "title": "[마켓뷰] 코스피, 기관 ‘사자’에 2% 상승… 美 반도체 지수 급등",
+          "press": "조선비즈"
+        },
+        {
+          "title": "코스피, 113포인트 올라 5150선 마감",
+          "press": "뉴스1"
+        },
+        {
+          "title": "올 4분기 테마형 ETF 신상 쏟아졌지만…자금은 ‘단기채·커버드콜’ 몰려",
+          "press": "이데일리"
+        },
+        {
+          "title": "한국판 '팔란티어' 꿈꾸는 다비오…\"해외 수주로 성장성 증명\"",
           "press": "머니투데이"
         },
         {
-          "title": "\"한미 증시, 내년 상반기 반등 전망…미 경기 확장·실질금리 플러스 우호적\"",
-          "press": "뉴시스"
-        },
-        {
-          "title": "고점서 '반토막' 삼전 17만원대인데…\"지금이 기회\"라는 고수의 조언",
-          "press": "한국경제TV"
-        },
-        {
-          "title": "\"1월 수익률 경쟁 시작되면 韓 증시 다시 선두권 갈 것\"…내년 상반기 반등론 솔솔",
-          "press": "뉴시스"
-        },
-        {
-          "title": "법안대로면 '0주'…유수홀딩스 개미는 왜 오너값 받나",
-          "press": "한국경제TV"
+          "title": "[오늘의증시] \"삼전닉스 날아가네\"...美 반도체 호재에 코스피 5100선 마감",
+          "press": "이코노미스트"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-17 04:12"
+    "updated_at": "2026-12-17 15:55"
   }
 ]
