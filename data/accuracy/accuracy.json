@@ -1,10 +1,10 @@
 {
-  "total_predictions": 195,
+  "total_predictions": 196,
   "evaluated_predictions": 184,
   "correct_predictions": 93,
   "accuracy_all": 0.5054,
   "accuracy_7d": 0.0,
-  "accuracy_30d": 0.5,
+  "accuracy_30d": 0.4762,
   "cumulative_return": 0.01056,
   "total_trades": 184,
   "daily_returns": [
@@ -745,5 +745,5 @@
       "return": -0.002381
     }
   ],
-  "last_updated": "2026-12-18 19:59"
+  "last_updated": "2026-12-19 00:28"
 }
