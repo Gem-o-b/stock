@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "kospi_close": 5165.93,
+  "kospi_close": 5150.48,
   "kospi_open": 5145.57,
   "kospi_high": 5236.44,
-  "kospi_low": 5125.33,
-  "kospi_volume": 120694887,
-  "usdkrw": 1340.96,
+  "kospi_low": 5113.76,
+  "kospi_volume": 214354671,
+  "usdkrw": 1349.07,
   "sp500": 7196.6,
   "nasdaq": 24420.18,
   "vix": 20.38,
@@ -430,8 +430,8 @@
       "time": "2026-12-18",
       "open": 5145.57,
       "high": 5236.44,
-      "low": 5125.33,
-      "close": 5165.93
+      "low": 5113.76,
+      "close": 5150.48
     }
   ]
 }
