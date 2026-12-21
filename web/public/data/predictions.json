@@ -19308,13 +19308,13 @@
     "date": "2026-12-21",
     "target_date": "2026-12-22",
     "prediction": "LONG",
-    "confidence": 0.57,
-    "probability_long": 0.57,
-    "probability_short": 0.43,
+    "confidence": 0.5607,
+    "probability_long": 0.5607,
+    "probability_short": 0.4393,
     "kospi_close": 5290.34,
     "sentiment": {
-      "avg_score": 0.1365,
-      "positive_ratio": 0.3,
+      "avg_score": 0.1032,
+      "positive_ratio": 0.2667,
       "negative_ratio": 0.1667,
       "article_count": 30
     },
@@ -19323,9 +19323,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1333.069946,
+          "value": 1333.329956,
           "importance": 266,
-          "contribution": 354596.6057,
+          "contribution": 354665.7683,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19374,8 +19374,16 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-22 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 17%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.4로 시장이 비교적 안정적입니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
+      "summary": "AI 모델은 2026-12-22 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 27%, 부정 17%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.4로 시장이 비교적 안정적입니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
       "news_headlines": [
+        {
+          "title": "“AI야, 돈 좀 벌어줘” 했더니…투자금 3분의 1 날렸다",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "하루 만에 '15%↑' 돌아온 상승장에 개미들 '솔깃'…\"추격 매수에 신중\" 왜",
+          "press": "한국경제TV"
+        },
         {
           "title": "[올댓차이나] 대만 증시, 美 증시 강세에 나흘째 상승 마감…2.82%↑",
           "press": "뉴시스"
@@ -19387,20 +19395,12 @@
         {
           "title": "이찬진 \"단일종목 레버리지 후회…일부 상폐 논의\"",
           "press": "연합뉴스TV"
-        },
-        {
-          "title": "코스피, 2%대 강세…CES 앞두고 자동차주 급등",
-          "press": "연합뉴스TV"
-        },
-        {
-          "title": "증시 밖에서 더 뜨거운 하이닉스…해외 코인거래소서 한 달 98조 거래",
-          "press": "헤럴드경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-21 21:15"
+    "updated_at": "2026-12-21 21:44"
   }
 ]
