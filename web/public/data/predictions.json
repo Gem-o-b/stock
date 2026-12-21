@@ -19308,14 +19308,14 @@
     "date": "2026-12-21",
     "target_date": "2026-12-22",
     "prediction": "LONG",
-    "confidence": 0.5201,
-    "probability_long": 0.5201,
-    "probability_short": 0.4799,
-    "kospi_close": 5246.3,
+    "confidence": 0.57,
+    "probability_long": 0.57,
+    "probability_short": 0.43,
+    "kospi_close": 5290.34,
     "sentiment": {
-      "avg_score": 0.6167,
-      "positive_ratio": 0.7,
-      "negative_ratio": 0.0667,
+      "avg_score": 0.1365,
+      "positive_ratio": 0.3,
+      "negative_ratio": 0.1667,
       "article_count": 30
     },
     "reasons": {
@@ -19323,38 +19323,38 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1332.439941,
+          "value": 1333.069946,
           "importance": 266,
-          "contribution": 354429.0244,
+          "contribution": 354596.6057,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -79.125742,
+          "value": -78.423109,
           "importance": 143,
-          "contribution": 11314.9811,
+          "contribution": 11214.5047,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
-          "name": "MACD",
-          "feature": "macd",
-          "value": -54.968109,
-          "importance": 191,
-          "contribution": 10498.9089,
-          "impact": "SHORT",
-          "description": "MACD 음수 → 하락 추세"
-        },
-        {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 48.73055,
+          "value": 50.185593,
           "importance": 211,
-          "contribution": 10282.1461,
+          "contribution": 10589.1602,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
+        },
+        {
+          "name": "MACD",
+          "feature": "macd",
+          "value": -51.454947,
+          "importance": 191,
+          "contribution": 9827.8948,
+          "impact": "SHORT",
+          "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "VIX 수준",
@@ -19367,40 +19367,40 @@
         }
       ],
       "market_summary": {
-        "rsi_14": 48.73,
+        "rsi_14": 50.19,
         "rsi_signal": "중립",
         "macd_signal": "매수",
         "vix_level": 17.39,
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-22 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 70%, 부정 7%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.4로 시장이 비교적 안정적입니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
+      "summary": "AI 모델은 2026-12-22 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 17%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.4로 시장이 비교적 안정적입니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
       "news_headlines": [
         {
-          "title": "코인 세금, 잃은 돈은 빼준다…2029년 과세 준비 시동",
-          "press": "더팩트"
+          "title": "[올댓차이나] 대만 증시, 美 증시 강세에 나흘째 상승 마감…2.82%↑",
+          "press": "뉴시스"
         },
         {
-          "title": "“기관 지속 매입에 산타랠리 기대감↑”…코스피 2.72% 급등, 5300선 턱밑",
-          "press": "디지털데일리"
+          "title": "이찬진 “단일 레버리지 ETF 도입 지금도 후회…일부 상폐 논의”",
+          "press": "문화일보"
         },
         {
-          "title": "현대차증권서 해킹 사고…계좌번호 등 1만 9225명 고객정보 유출",
-          "press": "동아일보"
+          "title": "이찬진 \"단일종목 레버리지 후회…일부 상폐 논의\"",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "지엠비코리아, 1068억 규모 전동식 워터펌프 자동차부품 공급계약",
+          "title": "코스피, 2%대 강세…CES 앞두고 자동차주 급등",
+          "press": "연합뉴스TV"
+        },
+        {
+          "title": "증시 밖에서 더 뜨거운 하이닉스…해외 코인거래소서 한 달 98조 거래",
           "press": "헤럴드경제"
-        },
-        {
-          "title": "키움증권, 대학생 앰버서더 1기 뽑는다…50명 선발",
-          "press": "파이낸셜뉴스"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-21 15:58"
+    "updated_at": "2026-12-21 21:15"
   }
 ]
