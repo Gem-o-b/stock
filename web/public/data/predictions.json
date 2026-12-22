@@ -19407,14 +19407,14 @@
     "date": "2026-12-22",
     "target_date": "2026-12-23",
     "prediction": "LONG",
-    "confidence": 0.7629,
-    "probability_long": 0.7629,
-    "probability_short": 0.2371,
+    "confidence": 0.8533,
+    "probability_long": 0.8533,
+    "probability_short": 0.1467,
     "kospi_close": 5169.86,
     "sentiment": {
-      "avg_score": -0.0584,
-      "positive_ratio": 0.2667,
-      "negative_ratio": 0.3333,
+      "avg_score": 0.1556,
+      "positive_ratio": 0.3667,
+      "negative_ratio": 0.2,
       "article_count": 30
     },
     "reasons": {
@@ -19422,9 +19422,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1341.380005,
+          "value": 1337.97998,
           "importance": 266,
-          "contribution": 356807.0813,
+          "contribution": 355902.6748,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19473,33 +19473,33 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-23 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 27%, 부정 33%입니다.\n\n[시장 상황] 공포지수(VIX)가 17.0로 시장이 비교적 안정적입니다.",
+      "summary": "AI 모델은 2026-12-23 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 20%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.0로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "제이알글로벌리츠 운용사 교체에 제동…이사 선임안 4건 모두 부결",
-          "press": "조선비즈"
+          "title": "‘삼전닉스’ 대신 이걸 살걸…‘몸값 200조’ 현대차그룹의 질주 [투자360]",
+          "press": "헤럴드경제"
         },
         {
-          "title": "[코인뉴스] 반등해도 고점 못 넘는 비트코인…저점 찍나",
-          "press": "데일리안"
+          "title": "코스피, 2%대 하락 마감…반도체주 일제히 약세",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
-          "press": "연합뉴스"
-        },
-        {
-          "title": "“이번엔 바닥이겠지, 돈 좀 빌릴게요”…연말 반등에 베팅한 빚투 개미들",
+          "title": "“4년 만에 드디어 찾아올까”…데이터로 따져본 산타랠리의 비밀 [데이터로 읽는 자산시장]",
           "press": "매일경제"
         },
         {
-          "title": "외국인 13거래일째 '팔자'…코스피 2.21% 하락한 5173.41 마감",
-          "press": "강원도민일보"
+          "title": "'4분기 실적 기대 이하라는데'…현대차 주가 30만원 넘은 이유 [주식R]",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "[올댓차이나] 홍콩 증시, 미중 반도체 갈등 우려 속 혼조 마감…H주 0.3%↓",
+          "press": "뉴시스"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-22 16:21"
+    "updated_at": "2026-12-22 21:00"
   }
 ]
