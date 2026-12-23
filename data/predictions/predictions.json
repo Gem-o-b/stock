@@ -19506,14 +19506,14 @@
     "date": "2026-12-23",
     "target_date": "2026-12-24",
     "prediction": "LONG",
-    "confidence": 0.5235,
-    "probability_long": 0.5235,
-    "probability_short": 0.4765,
+    "confidence": 0.5283,
+    "probability_long": 0.5283,
+    "probability_short": 0.4717,
     "kospi_close": 5201.81,
     "sentiment": {
-      "avg_score": 0.5648,
-      "positive_ratio": 0.7,
-      "negative_ratio": 0.1,
+      "avg_score": 0.1811,
+      "positive_ratio": 0.3667,
+      "negative_ratio": 0.1333,
       "article_count": 30
     },
     "reasons": {
@@ -19521,9 +19521,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1339.47998,
+          "value": 1338.780029,
           "importance": 266,
-          "contribution": 356301.6748,
+          "contribution": 356115.4878,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19572,33 +19572,33 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-24 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 70%, 부정 10%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.0로 시장이 비교적 안정적입니다.",
+      "summary": "AI 모델은 2026-12-24 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 13%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 17.0로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "\"2030년까지 슈퍼사이클 지속…향후 5년이 K반도체 운명 가른다\"",
-          "press": "한국경제"
+          "title": "“외국인 대체 왜 이래?” 코스피 팔아도 이 정도일 줄…무려 ‘13거래일’ 연속 순매도 ‘충격’ [투자360]",
+          "press": "헤럴드경제"
         },
         {
-          "title": "달러·원 1338원 '소폭 하락'…외인 코스피 매도 압력 '완화'",
-          "press": "뉴스1"
+          "title": "100만원 넣었더니 483만원 됐다…3개월 새 383% 뛴 종목",
+          "press": "한국경제TV"
         },
         {
-          "title": "코스피, 5220선 마감",
-          "press": "뉴스1"
+          "title": "삼전닉스가 쏜 '역대급 배당'…개미들 \"팔까, 더 들고 갈까\"",
+          "press": "한국경제TV"
         },
         {
-          "title": "[특징주] 美 반도체 수출통제법에 중국 보복 우려…희토류 관련주 강세(종합)",
+          "title": "피치, 한국 국가신용등급 'AA-' 유지…전망 '안정적'",
           "press": "연합뉴스"
         },
         {
-          "title": "코스피, 상승 마감",
-          "press": "연합뉴스"
+          "title": "[올댓차이나] 대만 증시, 엔비디아 신용등급 격하에 대폭 속락 마감…3.61%↓",
+          "press": "뉴시스"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-23 15:56"
+    "updated_at": "2026-12-23 20:46"
   }
 ]
