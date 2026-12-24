@@ -19605,14 +19605,14 @@
     "date": "2026-12-24",
     "target_date": "2026-12-25",
     "prediction": "SHORT",
-    "confidence": 0.776,
-    "probability_long": 0.224,
-    "probability_short": 0.776,
+    "confidence": 0.775,
+    "probability_long": 0.225,
+    "probability_short": 0.775,
     "kospi_close": 5248.66,
     "sentiment": {
-      "avg_score": 0.3089,
-      "positive_ratio": 0.4333,
-      "negative_ratio": 0.0667,
+      "avg_score": 0.1187,
+      "positive_ratio": 0.3,
+      "negative_ratio": 0.1667,
       "article_count": 30
     },
     "reasons": {
@@ -19620,9 +19620,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1335.380005,
+          "value": 1333.869995,
           "importance": 266,
-          "contribution": 355211.0813,
+          "contribution": 354809.4187,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19671,33 +19671,33 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-25 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 43%, 부정 7%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 15.7로 시장이 비교적 안정적입니다.",
+      "summary": "AI 모델은 2026-12-25 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 17%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 15.7로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "[마켓뷰] “증시에 산타 안 오셨네”… 코스피, 소폭 상승",
-          "press": "조선비즈"
-        },
-        {
-          "title": "파두, 472억 규모 SSD 컨트롤러 공급계약…작년 매출 절반",
-          "press": "이데일리"
-        },
-        {
-          "title": "시노펙스, 내년 자사주 100억 매입…10대 1 주식병합",
-          "press": "이데일리"
-        },
-        {
-          "title": "참여 저조한 대부업계 끌어안기… 새도약기금, 연체채권 매입가 올린다",
-          "press": "한국일보"
-        },
-        {
-          "title": "'벚꽃 배당' 늘지만 올해는 '연말 배당'...삼성전자가 변수",
+          "title": "국민연금, 내년 국내주식 상한 낮춘다…28.8%→26.8% 추산",
           "press": "비즈워치"
+        },
+        {
+          "title": "'가만히 있을걸'…1년에 8번 주식 갈아치운 개미들, 수익률 보니",
+          "press": "한국경제TV"
+        },
+        {
+          "title": "‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다 [종목Pick]",
+          "press": "헤럴드경제"
+        },
+        {
+          "title": "국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장",
+          "press": "연합뉴스"
+        },
+        {
+          "title": "국민연금, 내년 국내주식 비중 26.8%까지 가능…매도압력 없어",
+          "press": "뉴시스"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-24 16:07"
+    "updated_at": "2026-12-24 20:53"
   }
 ]
