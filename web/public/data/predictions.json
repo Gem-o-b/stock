@@ -19703,11 +19703,11 @@
   {
     "date": "2026-12-25",
     "target_date": "2026-12-28",
-    "prediction": "LONG",
-    "confidence": 0.9548,
-    "probability_long": 0.9548,
-    "probability_short": 0.0452,
-    "kospi_close": 4214.17,
+    "prediction": "SHORT",
+    "confidence": 0.7522,
+    "probability_long": 0.2478,
+    "probability_short": 0.7522,
+    "kospi_close": 5248.66,
     "sentiment": {
       "avg_score": 0.0844,
       "positive_ratio": 0.3333,
@@ -19719,58 +19719,58 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1434.709961,
+          "value": 1336.25,
           "importance": 266,
-          "contribution": 381632.8496,
+          "contribution": 355442.5,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 55.635894,
+          "value": 50.288193,
           "importance": 211,
-          "contribution": 11739.1735,
+          "contribution": 10610.8086,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
-          "name": "MACD",
-          "feature": "macd",
-          "value": 49.134896,
-          "importance": 191,
-          "contribution": 9384.7652,
-          "impact": "LONG",
-          "description": "MACD 양수 → 상승 추세"
-        },
-        {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": 40.125646,
+          "value": -58.880053,
           "importance": 143,
-          "contribution": 5737.9674,
-          "impact": "LONG",
-          "description": "MACD 시그널 양수 → 매수 신호"
+          "contribution": 8419.8476,
+          "impact": "SHORT",
+          "description": "MACD 시그널 음수 → 매도 신호"
+        },
+        {
+          "name": "MACD",
+          "feature": "macd",
+          "value": -31.380251,
+          "importance": 191,
+          "contribution": 5993.6279,
+          "impact": "SHORT",
+          "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 14.33,
+          "value": 14.82,
           "importance": 270,
-          "contribution": 3869.1,
+          "contribution": 4001.3999,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 55.64,
+        "rsi_14": 50.29,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 14.33,
+        "vix_level": 14.82,
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-28 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 33%, 부정 20%입니다.\n\n[시장 상황] 원/달러 환율이 1,435원으로 높은 편이라 외국인 투자자의 매도 압력이 있을 수 있습니다. 공포지수(VIX)가 14.3로 시장이 비교적 안정적입니다. 미국 증시가 전일 하락하여 (S&P500 -0.1%, 나스닥 -0.2%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 위에 있어 상승 흐름을 유지하고 있습니다.",
+      "summary": "AI 모델은 2026-12-28 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 33%, 부정 20%입니다.\n\n[시장 상황] 공포지수(VIX)가 14.8로 시장이 비교적 안정적입니다. 미국 증시가 전일 상승하여 (S&P500 +0.7%, 나스닥 +0.6%) 국내 시장에 긍정적인 영향을 줄 수 있습니다.",
       "news_headlines": [
         {
           "title": "\"3일 뒤면 늦는다\"…서학개미, 미국 주식 세금 110만원 아끼려면",
@@ -19797,6 +19797,6 @@
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-25 20:45"
+    "updated_at": "2026-12-25 20:59"
   }
 ]
