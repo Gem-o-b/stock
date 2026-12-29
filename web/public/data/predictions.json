@@ -19893,22 +19893,22 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "LONG",
+    "actual_close": 5238.44,
+    "is_correct": true,
     "updated_at": "2026-12-28 22:58"
   },
   {
     "date": "2026-12-29",
     "target_date": "2026-12-30",
     "prediction": "SHORT",
-    "confidence": 0.7445,
-    "probability_long": 0.2555,
-    "probability_short": 0.7445,
-    "kospi_close": 5139.09,
+    "confidence": 0.9673,
+    "probability_long": 0.0327,
+    "probability_short": 0.9673,
+    "kospi_close": 5238.44,
     "sentiment": {
-      "avg_score": 0.0578,
-      "positive_ratio": 0.2667,
+      "avg_score": 0.0803,
+      "positive_ratio": 0.4,
       "negative_ratio": 0.2333,
       "article_count": 30
     },
@@ -19917,84 +19917,84 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1337.400024,
+          "value": 1328.680054,
           "importance": 266,
-          "contribution": 355748.4065,
+          "contribution": 353428.8943,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 46.788539,
+          "value": 46.581505,
           "importance": 211,
-          "contribution": 9872.3818,
+          "contribution": 9828.6976,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -53.787653,
+          "value": -48.293495,
           "importance": 143,
-          "contribution": 7691.6343,
+          "contribution": 6905.9698,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -33.275738,
+          "value": -26.316865,
           "importance": 191,
-          "contribution": 6355.6659,
+          "contribution": 5026.5212,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 15.72,
+          "value": 15.43,
           "importance": 270,
-          "contribution": 4244.4001,
+          "contribution": 4166.1001,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 46.79,
+        "rsi_14": 46.58,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 15.72,
+        "vix_level": 15.43,
         "vix_status": "안정",
-        "trend": "5일 이동평균 하회"
+        "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-30 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 27%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.7로 시장이 비교적 안정적입니다. 미국 증시가 전일 하락하여 (S&P500 -0.1%, 나스닥 -0.4%) 국내 시장에 부정적인 영향을 줄 수 있습니다. 최근 주가가 단기 평균선 아래로 내려와 하락 흐름입니다.",
+      "summary": "AI 모델은 2026-12-30 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 40%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.4로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "붉은 양의 해 첫 달, 증시 붉게 물들까",
-          "press": "머니투데이"
+          "title": "금융투자협회 신임 비상근부회장에 김승호 현대인베스트먼트자산운용 대표",
+          "press": "한국경제TV"
         },
         {
-          "title": "[부꾸미]\"반도체 올인은 금물\"…2027년 돈 버는 ETF, 따로 있다",
-          "press": "머니투데이"
+          "title": "오픈에셋, 중기부 장관상 수상…토큰화 예금 협업",
+          "press": "한국경제TV"
         },
         {
-          "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 28일자",
-          "press": "조선일보"
+          "title": "\"반도체·AI 넘어 우주·양자까지\"…국민성장펀드 투자처 넓어진다",
+          "press": "한국경제TV"
         },
         {
-          "title": "‘낙하산’ 농협만 빼고… 빅4 은행장 선임 과정 조사",
-          "press": "조선일보"
+          "title": "국민성장펀드 첫해 34.7조 지원… 내년엔 40조로 확대",
+          "press": "한국일보"
         },
         {
-          "title": "한은 이전 1조 든다? ECB, 같은 도시서 옮겼는데 2조 육박",
-          "press": "조선일보"
+          "title": "코스피 7764 돼야 개인은 본전…외인 48조 벌 때, 29조 잃었다",
+          "press": "중앙일보"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-29 04:32"
+    "updated_at": "2026-12-29 16:55"
   }
 ]
