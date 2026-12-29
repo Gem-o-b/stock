@@ -19917,9 +19917,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1331.140015,
+          "value": 1331.160034,
           "importance": 266,
-          "contribution": 354083.2439,
+          "contribution": 354088.5691,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19995,6 +19995,6 @@
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-29 21:59"
+    "updated_at": "2026-12-29 22:21"
   }
 ]
