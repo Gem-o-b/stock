@@ -19902,13 +19902,13 @@
     "date": "2026-12-29",
     "target_date": "2026-12-30",
     "prediction": "SHORT",
-    "confidence": 0.9673,
-    "probability_long": 0.0327,
-    "probability_short": 0.9673,
+    "confidence": 0.9363,
+    "probability_long": 0.0637,
+    "probability_short": 0.9363,
     "kospi_close": 5238.44,
     "sentiment": {
-      "avg_score": 0.0803,
-      "positive_ratio": 0.4,
+      "avg_score": 0.0678,
+      "positive_ratio": 0.3667,
       "negative_ratio": 0.2333,
       "article_count": 30
     },
@@ -19917,9 +19917,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1328.680054,
+          "value": 1331.140015,
           "importance": 266,
-          "contribution": 353428.8943,
+          "contribution": 354083.2439,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -19968,33 +19968,33 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 상회"
       },
-      "summary": "AI 모델은 2026-12-30 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 40%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.4로 시장이 비교적 안정적입니다.",
+      "summary": "AI 모델은 2026-12-30 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 37%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.4로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "금융투자협회 신임 비상근부회장에 김승호 현대인베스트먼트자산운용 대표",
-          "press": "한국경제TV"
+          "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]",
+          "press": "한국경제"
         },
         {
-          "title": "오픈에셋, 중기부 장관상 수상…토큰화 예금 협업",
-          "press": "한국경제TV"
+          "title": "AI가 밀고 수주잔고가 받치고…새해에도 웃는 반도체·조선·전력기기",
+          "press": "이데일리"
         },
         {
-          "title": "\"반도체·AI 넘어 우주·양자까지\"…국민성장펀드 투자처 넓어진다",
-          "press": "한국경제TV"
+          "title": "트럼프 또 칼 빼들었는데…증권가 \"이란 때와 다르다\" 왜? [분석+]",
+          "press": "한국경제"
         },
         {
-          "title": "국민성장펀드 첫해 34.7조 지원… 내년엔 40조로 확대",
-          "press": "한국일보"
+          "title": "산은 노조, 부산 이전 막으려고 “김민석 3만원” 후원 독려했다",
+          "press": "조선일보"
         },
         {
-          "title": "코스피 7764 돼야 개인은 본전…외인 48조 벌 때, 29조 잃었다",
-          "press": "중앙일보"
+          "title": "은행→반도체→IT…내년 돈 버는 투자는 또 어디로? [투자360]",
+          "press": "헤럴드경제"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-29 16:55"
+    "updated_at": "2026-12-29 21:59"
   }
 ]
