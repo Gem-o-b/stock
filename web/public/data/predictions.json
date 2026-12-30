@@ -19992,23 +19992,23 @@
         }
       ]
     },
-    "actual": null,
-    "actual_close": null,
-    "is_correct": null,
+    "actual": "SHORT",
+    "actual_close": 5177.8,
+    "is_correct": true,
     "updated_at": "2026-12-29 22:21"
   },
   {
     "date": "2026-12-30",
     "target_date": "2026-12-31",
-    "prediction": "SHORT",
-    "confidence": 0.8579,
-    "probability_long": 0.1421,
-    "probability_short": 0.8579,
-    "kospi_close": 5238.44,
+    "prediction": "LONG",
+    "confidence": 0.6982,
+    "probability_long": 0.6982,
+    "probability_short": 0.3018,
+    "kospi_close": 5177.8,
     "sentiment": {
-      "avg_score": 0.0622,
-      "positive_ratio": 0.3,
-      "negative_ratio": 0.2333,
+      "avg_score": 0.045,
+      "positive_ratio": 0.2,
+      "negative_ratio": 0.1667,
       "article_count": 30
     },
     "reasons": {
@@ -20016,84 +20016,84 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1331.920044,
+          "value": 1331.73999,
           "importance": 266,
-          "contribution": 354290.7317,
+          "contribution": 354242.8374,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
         {
           "name": "RSI(14)",
           "feature": "rsi_14",
-          "value": 46.581505,
+          "value": 46.826682,
           "importance": 211,
-          "contribution": 9828.6976,
+          "contribution": 9880.4299,
           "impact": "LONG",
           "description": "RSI 높음 → 과매수 구간"
         },
         {
           "name": "MACD 시그널",
           "feature": "macd_signal",
-          "value": -48.293495,
+          "value": -43.715242,
           "importance": 143,
-          "contribution": 6905.9698,
+          "contribution": 6251.2796,
           "impact": "SHORT",
           "description": "MACD 시그널 음수 → 매도 신호"
         },
         {
           "name": "MACD",
           "feature": "macd",
-          "value": -26.316865,
+          "value": -25.402228,
           "importance": 191,
-          "contribution": 5026.5212,
+          "contribution": 4851.8256,
           "impact": "SHORT",
           "description": "MACD 음수 → 하락 추세"
         },
         {
           "name": "VIX 수준",
           "feature": "vix_level",
-          "value": 15.7,
+          "value": 15.55,
           "importance": 270,
-          "contribution": 4238.9999,
+          "contribution": 4198.5001,
           "impact": "SHORT",
           "description": "높은 공포지수 → 시장 불안"
         }
       ],
       "market_summary": {
-        "rsi_14": 46.58,
+        "rsi_14": 46.83,
         "rsi_signal": "중립",
         "macd_signal": "매수",
-        "vix_level": 15.7,
+        "vix_level": 15.55,
         "vix_status": "안정",
-        "trend": "5일 이동평균 상회"
+        "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-31 KOSPI가 하락(SHORT)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 30%, 부정 23%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.7로 시장이 비교적 안정적입니다. 미국 증시가 전일 하락하여 (S&P500 -0.3%, 나스닥 -0.2%) 국내 시장에 부정적인 영향을 줄 수 있습니다.",
+      "summary": "AI 모델은 2026-12-31 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 20%, 부정 17%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.6로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "PF 부실에 다시 고금리…부동산신탁·저축은행 회복 요원",
-          "press": "이데일리"
+          "title": "잔금 지급 또 연기…위메이드 中 매각 해 넘긴다",
+          "press": "비즈워치"
         },
         {
-          "title": "\"더 오를 줄 알았는데\"…개미들 몰려간 뒤 벌어진 반전",
+          "title": "[네이버·두나무 빅딜 제동]②'K-코인베이스' 물건너가나",
+          "press": "비즈워치"
+        },
+        {
+          "title": "\"중2도 하이닉스 얘기할 때 무시했다\"…베테랑 애널 반도체 급락 '사과문'",
+          "press": "뉴스1"
+        },
+        {
+          "title": "\"내년 코스피 8,500\"…'9천피' 물린 개미가 본전 찾으려면 [2027 증시전망]",
           "press": "한국경제TV"
         },
         {
-          "title": "[주식 매매 상위 종목 및 환율] 2026년 12월 29일자",
-          "press": "조선일보"
-        },
-        {
-          "title": "[주요경제지표] 2026년 12월 29일자",
-          "press": "조선일보"
-        },
-        {
-          "title": "서민 내집 마련 돕는 ‘정책 주택대출’ 연체액 3년 새 45% 급증",
-          "press": "조선일보"
+          "title": "'9000피' 찍었던 코스피…5177로 올해 거래 마무리",
+          "press": "비즈워치"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-30 01:51"
+    "updated_at": "2026-12-30 16:41"
   }
 ]
