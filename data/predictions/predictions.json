@@ -20001,14 +20001,14 @@
     "date": "2026-12-30",
     "target_date": "2026-12-31",
     "prediction": "LONG",
-    "confidence": 0.6982,
-    "probability_long": 0.6982,
-    "probability_short": 0.3018,
+    "confidence": 0.6835,
+    "probability_long": 0.6835,
+    "probability_short": 0.3165,
     "kospi_close": 5177.8,
     "sentiment": {
-      "avg_score": 0.045,
-      "positive_ratio": 0.2,
-      "negative_ratio": 0.1667,
+      "avg_score": 0.2411,
+      "positive_ratio": 0.4667,
+      "negative_ratio": 0.2333,
       "article_count": 30
     },
     "reasons": {
@@ -20016,9 +20016,9 @@
         {
           "name": "환율 수준",
           "feature": "usdkrw_level",
-          "value": 1331.73999,
+          "value": 1332.859985,
           "importance": 266,
-          "contribution": 354242.8374,
+          "contribution": 354540.7561,
           "impact": "SHORT",
           "description": "고환율 → 수출 유리/외인 매도"
         },
@@ -20067,33 +20067,33 @@
         "vix_status": "안정",
         "trend": "5일 이동평균 하회"
       },
-      "summary": "AI 모델은 2026-12-31 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 뚜렷한 방향성 없이 중립적입니다. 수집된 30건의 기사 중 긍정 20%, 부정 17%입니다.\n\n[시장 상황] 공포지수(VIX)가 15.6로 시장이 비교적 안정적입니다.",
+      "summary": "AI 모델은 2026-12-31 KOSPI가 상승(LONG)할 것으로 예측했습니다.\n\n[뉴스 동향] 오늘 뉴스는 전반적으로 긍정적입니다. 수집된 30건의 기사 중 긍정 47%, 부정 23%로 시장에 호재성 소식이 많았습니다.\n\n[시장 상황] 공포지수(VIX)가 15.6로 시장이 비교적 안정적입니다.",
       "news_headlines": [
         {
-          "title": "잔금 지급 또 연기…위메이드 中 매각 해 넘긴다",
-          "press": "비즈워치"
+          "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
+          "press": "이데일리"
         },
         {
-          "title": "[네이버·두나무 빅딜 제동]②'K-코인베이스' 물건너가나",
-          "press": "비즈워치"
+          "title": "[올댓차이나] 대만 증시, 첨단 반도체 수가 인상에 이틀째 상승…0.78%↑",
+          "press": "뉴시스"
         },
         {
-          "title": "\"중2도 하이닉스 얘기할 때 무시했다\"…베테랑 애널 반도체 급락 '사과문'",
-          "press": "뉴스1"
+          "title": "9천 찍었던 코스피…5,170선으로 올해 증시 마침표",
+          "press": "연합뉴스TV"
         },
         {
-          "title": "\"내년 코스피 8,500\"…'9천피' 물린 개미가 본전 찾으려면 [2027 증시전망]",
-          "press": "한국경제TV"
+          "title": "10배 뛰었다 80% 폭락…AI 롤러코스터 탄 日증시, 닛케이는 6만1000 마감",
+          "press": "아시아경제"
         },
         {
-          "title": "'9000피' 찍었던 코스피…5177로 올해 거래 마무리",
-          "press": "비즈워치"
+          "title": "[앵커리포트] 구천피 환호 끝...종가 고점 대비 -43%",
+          "press": "연합뉴스TV"
         }
       ]
     },
     "actual": null,
     "actual_close": null,
     "is_correct": null,
-    "updated_at": "2026-12-30 16:41"
+    "updated_at": "2026-12-30 21:11"
   }
 ]
